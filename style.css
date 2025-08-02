@@ -1,0 +1,357 @@
+/* root start */
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* root end */
+/* ********************************************* */
+
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 50px 0;
+}
+
+/* user start */
+
+.user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user__nickname {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.user__name {
+    font-weight: 700;
+    font-size: 40px;
+    color: #42444D;
+}
+
+.user__socials {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.user__link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 30px;
+    color: #42444D;
+    text-align: center;
+}
+
+/* user end */
+/* ******************************************** */
+
+
+/* pages start */
+
+
+.pages {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pages__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    gap: 10px;
+}
+
+.pages__content-arrowLeft {
+    padding: 7px;
+    background-color: #FF6D4D;
+    border-radius: 10px;
+    border: none;
+}
+
+.pages__content-arrowRight {
+    padding: 7px;
+    background-color: #FF6D4D;
+    border-radius: 10px;
+    border: none;
+    rotate: 180deg;
+}
+
+.pages__content-nums {
+    padding: 10px 30px;
+    background: #D9D9D9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pages__content-num {
+    font-weight: 600;
+    font-size: 20px;
+    width: 24px;
+    color: #42444D;
+    border: none;
+    background: inherit;
+}
+
+.pages__content-num.active {
+    padding: 3px;
+    background: #FF6D4D;
+    border-radius: 10px;
+    color: #fff;
+    width: 28px;
+}
+
+/* pages end */
+/* ********************************************** */
+
+
+/* youtuberCard start */
+
+.youtuberCard {
+    max-width: 310px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.youtuberCard__avatarBox {
+    width: 100%;
+    background: linear-gradient(#FF6D4D, #FF5631);
+    padding: 27px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.youtuberCard__avatarBox-avatar {
+    width: 100%;
+}
+
+.youtuberCard__nick {
+    border-radius: 20px;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #42444D;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-family: Montserrat;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* youtuberCard end */
+/* *********************************************** */
+
+/* inputs start */
+
+.inputBox {
+    max-width: 630px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.inputBox__label {
+    font-size: 20px;
+    font-family: Montserrat;
+    font-weight: 700;
+    color: #42444D;
+}
+
+
+.inputBox__input {
+    padding: 20px;
+    outline: none;
+    border: 1px solid #00000033;
+    border-radius: 10px;
+}
+
+/* inputs end */
+/* *********************************************** */
+
+
+/* categori start */
+
+.categori {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    font-family: sans-serif;
+    font-size: 20px;
+    /* размер шрифта */
+}
+
+.categori input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.checkmark {
+    width: 23px;
+    height: 23px;
+    background-color: #fff;
+    border: 1px solid #42444D;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 8px;
+    transition: background-color 0.2s;
+}
+
+.categori input:checked+.checkmark::after {
+    content: "✓";
+    color: white;
+    font-size: 16px;
+}
+
+.categori input:checked+.checkmark {
+    background-color: #42444D;
+}
+
+.categori-text {
+    font-size: 15px;
+    font-family: Montserrat;
+    color: #42444D;
+    font-weight: 500;
+}
+
+/* categori end */
+/* ************************************************ */
+
+/* socials start */
+.social {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.social__input {
+    max-width: 600px;
+    width: 100%;
+    padding: 20px 20px;
+    font-size: 15px;
+    font-family: Montserrat;
+    font-weight: 500;
+    color: #42444D;
+    border: 1px solid #00000033;
+    outline: none;
+    border-radius: 10px;
+}
+
+.social__input::placeholder {
+    color: #42444D99;
+}
+
+.social__iconBox {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FF5631;
+    border-radius: 10px;
+}
+
+/* social end */
+/* ************************************************ */
+
+/* donatItem start */
+.donatItem {
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #00000033;
+}
+
+.donatItem__head {
+    display: flex;
+    gap: 17px;
+    align-items: end;
+}
+
+.donatItem__avatarBox {
+    width: 22px;
+    height: 22px;
+}
+
+.donatItem__text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 20px;
+    color: #42444d;
+}
+
+.donatItem__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.donatItem__paySum {
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Montserrat;
+    color: #42444d;
+}
+
+.donatItem__currency {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Montserrat;
+    color: #42444d;
+}
+
+/* donatItem end */
+/* ************************************************ */
+
+/* btns start */
+.btn {
+    width: fit-content;
+    padding: 18px 39px;
+    background-color: #42444D;
+    border-radius: 10px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Montserrat;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-active{
+    background-color: #FF5631;
+}
+/* btns end */
+/* ************************************************ */
